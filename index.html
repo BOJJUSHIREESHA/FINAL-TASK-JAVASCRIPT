@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Fake Store API Products</h1>
+
+  <!-- Search -->
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+  >
+
+  <!-- Category Filter -->
+  <select id="categoryFilter">
+    <option value="all">All Categories</option>
+  </select>
+
+  <!-- Sort -->
+  <select id="sortFilter">
+    <option value="default">Sort By Price</option>
+
+    <option value="low->High">Low → High</option>
+
+    <option value="highToLow">High → Low</option>
+  </select>
+
+  <!-- Product Container -->
+  <div id="products"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
